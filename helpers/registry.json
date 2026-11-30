@@ -1205,11 +1205,11 @@
         {
             "sellToken": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
             "buyToken": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
-            "symbols": "tBTC > WETH > USDbC",
-            "dex": "aerodrome",
+            "symbols": "tBTC > USDC > USDbC",
+            "dex": "aeroSlipstream",
             "path": [
                 "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
-                "0x4200000000000000000000000000000000000006",
+                "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
                 "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca"
             ]
         },
@@ -1447,10 +1447,11 @@
         {
             "sellToken": "0x820c137fa70c8691f0e44dc420a5e53c168921dc",
             "buyToken": "0x4200000000000000000000000000000000000006",
-            "symbols": "USDS > WETH",
+            "symbols": "USDS > USDC > WETH",
             "dex": "aeroCL",
             "path": [
                 "0x820c137fa70c8691f0e44dc420a5e53c168921dc",
+                "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
                 "0x4200000000000000000000000000000000000006"
             ]
         },
