@@ -981,11 +981,10 @@
         {
             "sellToken": "0x2dad3a13ef0c6366220f989157009e501e7938f8",
             "buyToken": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-            "symbols": "EXTRA > WETH > AERO",
+            "symbols": "EXTRA > AERO",
             "dex": "aerodrome",
             "path": [
                 "0x2dad3a13ef0c6366220f989157009e501e7938f8",
-                "0x4200000000000000000000000000000000000006",
                 "0x940181a94a35a4569e4529a3cdfb74e38fd98631"
             ]
         },
@@ -1060,10 +1059,11 @@
         {
             "sellToken": "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
             "buyToken": "0x4200000000000000000000000000000000000006",
-            "symbols": "fBOMB > WETH",
-            "dex": "aerodrome",
+            "symbols": "fBOMB > USDC > WETH",
+            "dex": "aero",
             "path": [
                 "0x74ccbe53f77b08632ce0cb91d3a545bf6b8e0979",
+                "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
                 "0x4200000000000000000000000000000000000006"
             ]
         },
@@ -1288,21 +1288,21 @@
         {
             "sellToken": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
             "buyToken": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-            "symbols": "USDbC > WETH > USDC",
-            "dex": "uniV3",
+            "symbols": "USDbC > USDC",
+            "dex": "aeroCL",
             "path": [
                 "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
-                "0x4200000000000000000000000000000000000006",
                 "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
             ]
         },
         {
             "sellToken": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
             "buyToken": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-            "symbols": "USDbC > AERO",
-            "dex": "aerodrome",
+            "symbols": "USDbC > USDC > AERO",
+            "dex": "uniV3",
             "path": [
                 "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+                "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
                 "0x940181a94a35a4569e4529a3cdfb74e38fd98631"
             ]
         },
@@ -1320,10 +1320,11 @@
         {
             "sellToken": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
             "buyToken": "0x4200000000000000000000000000000000000006",
-            "symbols": "USDbC > WETH",
-            "dex": "uniV3",
+            "symbols": "USDbC > USDC > WETH",
+            "dex": "aeroCL",
             "path": [
                 "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+                "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
                 "0x4200000000000000000000000000000000000006"
             ]
         },
@@ -1551,7 +1552,7 @@
             "sellToken": "0x04c0599ae5a44757c0af6f9ec3b93da8976c150a",
             "buyToken": "0x4200000000000000000000000000000000000006",
             "symbols": "weETH > WETH",
-            "dex": "aeroSlipstream",
+            "dex": "uniV3",
             "path": [
                 "0x04c0599ae5a44757c0af6f9ec3b93da8976c150a",
                 "0x4200000000000000000000000000000000000006"
